@@ -40,4 +40,7 @@ Requirements written in **bold** are on the primary todo list.
 - [ ] are associated with a card
 
 ### Teams
-a stable user groups
+stable user groups
+- [ ] have users (many-to-many)
+- [ ] may be edited (by whom?)
+- ? do Retros belongs to teams, or would it be only a fast way to grant provide access to multiple users?
