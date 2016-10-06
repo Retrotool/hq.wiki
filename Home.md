@@ -3,6 +3,11 @@ Requirements written in **bold** are on the primary todo list.
 
 ## Functional requirements
 - [ ] live updates
+- [ ] two modules: client and server;
+  - client provides UI and query server for the data;
+  - server works as API provider only (but may contain view rendering for prototyping);
+  - server provides data access as a REST endpoints (data init, ? fallback) and by websockets for synchronization purposes;
+  - ? we actually may want to go websockets-only, providing REST-like interface over websockets instead. Be sure access checks works automagically this way, or implement manual checks if this is not the case;
 - [ ] ? Auth0 for auth
 
 ### Retrospective
